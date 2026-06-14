@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teranga Voyages</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        /* Thème Agence de Voyage */
+        .travel-hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#"><i class="bi bi-compass-fill me-2"></i>Horizon Voyages</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#travelNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="travelNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#accueil">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#circuits">Circuits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="accueil" class="travel-hero text-white text-center py-5 d-flex align-items-center" style="min-height: 80vh;">
+        <div class="container p-5 bg-dark bg-opacity-25 rounded-3">
+            <h1 class="display-4 fw-bold">Explorez le Monde avec Nous</h1>
+            <p class="lead my-4">Des séjours sur-mesure et des aventures inoubliables aux quatre coins du globe.</p>
+            <a href="#destinations" class="btn btn-primary btn-lg px-5 shadow">Planifier mon voyage</a>
+        </div>
+    </header>
+
+    <section id="destinations" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Destinations Tendances</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Bali">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Bali, Indonésie</h5>
+                            <p class="card-text text-muted">Plages de rêve, rizières en terrasses et sérénité spirituelle vous attendent.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Kyoto">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Kyoto, Japon</h5>
+                            <p class="card-text text-muted">Un voyage unique entre traditions séculaires, temples majestueux et modernité.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Paris">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Paris, France</h5>
+                            <p class="card-text text-muted">Découvrez l'art, la gastronomie, la culture et l'architecture de la Ville Lumière.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="circuits" class="py-5 bg-light">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="text-center fw-bold mb-5">Nos Formules de Circuits</h2>
+            
+            <div class="accordion shadow-sm" id="accordionTravel">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                            Pack Aventure Safari (Afrique du Sud)
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionTravel">
+                        <div class="accordion-body">
+                            <p>7 jours au cœur du parc national Kruger pour observer le "Big Five" avec un guide professionnel. Logement en lodge éco-responsable.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                            Échappée Culturelle & Fjords (Norvège)
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionTravel">
+                        <div class="accordion-body">
+                            <p>Une croisière spectaculaire de 10 jours à travers les fjords norvégiens, incluant des randonnées guidées et la visite d'Oslo.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                            Détente & Plages Privées (Maldives)
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionTravel">
+                        <div class="accordion-body">
+                            <p>Formule Tout Inclus dans un bungalow sur pilotis. Idéal pour les lunes de miel ou pour une déconnexion totale au soleil.</p>
+                            <a href="#" class="btn btn-outline-primary btn-sm">Voir les détails</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container" style="max-width: 650px;">
+            <h2 class="text-center fw-bold mb-4">Demande de Devis Personnalisé</h2>
+            <form class="p-4 border rounded shadow-sm bg-white">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label"></label>
+                        <input type="text" class="form-control" placeholder="Serigne Malick Tall Diouf" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label"></label>
+                        <input type="email" class="form-control" placeholder="malickdiouf065@gmail.com" required>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label"></label>
+                    <select class="form-select">
+                        <option selected>paris france</option>
+                        <option>Bali, Indonésie</option>
+                        <option>Kyoto, Japon</option>
+                        <option>Paris, France</option>
+                        <option>Autre (Préciser dans le message)</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Bonjour, je souhaite réserver un voyage pour destination paris du date départ 25 juin au date retour  15 juillet pour 7 personnes. Merci de me confirmer la disponibilité et le montant de l’acompte. Cordialement, </label>
+                    <textarea class="form-control" rows="4" placeholder=></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100"></button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light py-4 text-center">
+        <div class="container">
+            <div class="mb-3">
+                <a href="#" class="text-light me-3 fs-5"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-light me-3 fs-5"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="mb-0">&copy; 2026 teranga voyage. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
